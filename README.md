@@ -6,15 +6,8 @@ Il progetto parte da una hero progettata in Figma e ne conserva identità visiva
 
 ## Demo
 
-La demo GitHub Pages sarà disponibile dopo la creazione del repository remoto e l’attivazione di **Settings → Pages → Source: GitHub Actions**.
-
-URL previsto:
-
-```text
-https://<username>.github.io/<repository>/
-```
-
-Non è ancora indicato un link pubblico perché il repository non ha un remote GitHub configurato.
+- [Demo GitHub Pages](https://vincenzomec97-ship-it.github.io/gym-landing-page/)
+- [Repository GitHub](https://github.com/vincenzomec97-ship-it/gym-landing-page)
 
 ## Anteprima
 
@@ -152,4 +145,4 @@ Altri sviluppi possibili:
 
 ## Stato
 
-Versione portfolio completa e pronta per essere collegata a un repository GitHub. Il deploy non è stato eseguito e nessun push è stato effettuato.
+Versione portfolio completa, pubblicata su GitHub e distribuita tramite GitHub Pages.
