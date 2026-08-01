@@ -4,10 +4,10 @@ Landing page responsive e orientata alla conversione, realizzata come **progetto
 
 Il progetto parte da una hero progettata in Figma e ne conserva identità visiva, palette nero–giallo–bianco, tipografia sportiva, texture e immagine principale.
 
-## Demo
-
-- [Demo GitHub Pages](https://vincenzomec97-ship-it.github.io/gym-landing-page/)
-- [Repository GitHub](https://github.com/vincenzomec97-ship-it/gym-landing-page)
+[Demo online](https://vincenzomec97-ship-it.github.io/gym-landing-page/) ·
+[Case study](https://vincenzomec97-ship-it.github.io/VinMec-portfolio/projects/fitzone-case-study/) ·
+[Portfolio](https://vincenzomec97-ship-it.github.io/VinMec-portfolio/) ·
+[Repository](https://github.com/vincenzomec97-ship-it/gym-landing-page)
 
 ## Anteprima
 
@@ -53,6 +53,12 @@ Mostrare come un design Figma possa diventare una landing page completa, accessi
 - CSS3 mobile-first, Grid e Flexbox;
 - JavaScript ES6+ senza librerie;
 - GitHub Actions e GitHub Pages;
+
+## Ruolo
+
+UI/UX design, implementazione responsive da Figma, sviluppo frontend,
+accessibilità, ottimizzazione per GitHub Pages e test manuali a cura di Vincenzo
+Meccariello.
 - Google Fonts: Piedra e Poppins.
 
 Non sono presenti framework, dipendenze npm, database o servizi esterni.
@@ -146,3 +152,10 @@ Altri sviluppi possibili:
 ## Stato
 
 Versione portfolio completa, pubblicata su GitHub e distribuita tramite GitHub Pages.
+
+## Autore
+
+**Vincenzo Meccariello** — Junior Frontend Developer & UI/UX Designer.
+
+[Portfolio](https://vincenzomec97-ship-it.github.io/VinMec-portfolio/) ·
+[LinkedIn](https://www.linkedin.com/in/vincenzo-meccariello-4140b9386/)
